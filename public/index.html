@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>Attendance App</title><link rel="stylesheet" href="/styles.css"/></head>
+<body>
+  <header class="container header"><h1>Attendance Manager</h1><nav><a class="btn" href="/take">Take Attendance</a><a class="btn outline" href="/admin">Admin</a><a class="btn" href="/reports">Reports</a></nav></header>
+  <main class="container">
+    <section class="card">
+      <h2>Welcome</h2>
+      <p>Use this simple app to manage student lists and take daily attendance. Click "Admin" to add/remove students.</p>
+    </section>
+  </main>
+  <footer class="container footer">© <span id="year"></span> Attendance App</footer>
+  <script>document.getElementById("year").textContent=new Date().getFullYear();</script>
+</body>
+</html>

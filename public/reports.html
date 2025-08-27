@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>Reports — Attendance</title><link rel="stylesheet" href="/styles.css"/></head>
+<body>
+  <header class="container header"><h1>Reports</h1><nav><a class="btn" href="/">Home</a><a class="btn outline" href="/admin">Admin</a></nav></header>
+  <main class="container">
+    <section class="card">
+      <label>Date <input id="repDate" type="date"></label>
+      <button id="searchBtn" class="btn">Search</button>
+      <button id="exportBtn" class="btn outline">Export CSV</button>
+      <div id="reportArea"></div>
+    </section>
+  </main>
+  <footer class="container footer">© <span id="year"></span> Attendance App</footer>
+  <script src="/reports.js"></script>
+  <script>document.getElementById("year").textContent=new Date().getFullYear();</script>
+</body>
+</html>

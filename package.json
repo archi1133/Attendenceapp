@@ -1,0 +1,16 @@
+{
+  "name": "attendance-app",
+  "version": "1.0.0",
+  "description": "School Attendance Management App (Node.js + Express + HTML/CSS/JS)",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "uuid": "^9.0.1",
+    "csv-writer": "^1.6.0"
+  }
+}

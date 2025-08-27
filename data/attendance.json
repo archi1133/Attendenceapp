@@ -1,0 +1,22 @@
+[
+  {
+    "id": "b9102818-f2cc-4e13-8ac4-c0069727fd17",
+    "date": "2025-08-27",
+    "className": "10A",
+    "records": [
+      {
+        "studentId": "s1",
+        "status": "late"
+      },
+      {
+        "studentId": "s2",
+        "status": "late"
+      },
+      {
+        "studentId": "s3",
+        "status": "late"
+      }
+    ],
+    "createdAt": 1756276817213
+  }
+]

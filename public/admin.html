@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>Admin — Attendance</title><link rel="stylesheet" href="/styles.css"/></head>
+<body>
+  <header class="container header"><h1>Admin</h1><nav><a class="btn" href="/">Home</a><a class="btn" href="/take">Take Attendance</a></nav></header>
+  <main class="container">
+    <section class="card">
+      <h2>Add Student</h2>
+      <form id="addForm" class="form">
+        <label>Name <input name="name" required></label>
+        <label>Roll <input name="roll" required></label>
+        <label>Class <input name="className"></label>
+        <button class="btn" type="submit">Add</button>
+      </form>
+      <p id="addMsg" class="msg"></p>
+    </section>
+    <section class="card">
+      <h2>Students</h2>
+      <div id="studentsList"></div>
+    </section>
+  </main>
+  <footer class="container footer">© <span id="year"></span> Attendance App</footer>
+  <script src="/admin.js"></script>
+  <script>document.getElementById("year").textContent=new Date().getFullYear();</script>
+</body>
+</html>

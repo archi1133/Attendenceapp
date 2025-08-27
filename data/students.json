@@ -1,0 +1,27 @@
+[
+  {
+    "id": "s1",
+    "name": "Aarav Patel",
+    "roll": "01",
+    "className": "10A"
+  },
+  {
+    "id": "s2",
+    "name": "Meera Shah",
+    "roll": "02",
+    "className": "10A"
+  },
+  {
+    "id": "s3",
+    "name": "Rohit Kumar",
+    "roll": "03",
+    "className": "10A"
+  },
+  {
+    "id": "ecff1d7f-154b-4d5f-bfa6-ddedb2ba57c5",
+    "name": "Archi Patel",
+    "roll": "12",
+    "className": "10s",
+    "createdAt": 1756276952315
+  }
+]
