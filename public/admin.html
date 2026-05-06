@@ -1,26 +1,65 @@
 <!doctype html>
 <html lang="en">
-<head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>Admin — Attendance</title><link rel="stylesheet" href="/styles.css"/></head>
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Admin — Attendance</title>
+  <link rel="stylesheet" href="/styles.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+  <script src="https://cdn.jsdelivr.net/npm/tsparticles@2/tsparticles.bundle.min.js"></script>
+</head>
 <body>
-  <header class="container header"><h1>Admin</h1><nav><a class="btn" href="/">Home</a><a class="btn" href="/take">Take Attendance</a></nav></header>
-  <main class="container">
-    <section class="card">
-      <h2>Add Student</h2>
-      <form id="addForm" class="form">
-        <label>Name <input name="name" required></label>
-        <label>Roll <input name="roll" required></label>
-        <label>Class <input name="className"></label>
-        <button class="btn" type="submit">Add</button>
-      </form>
-      <p id="addMsg" class="msg"></p>
-    </section>
-    <section class="card">
-      <h2>Students</h2>
-      <div id="studentsList"></div>
-    </section>
-  </main>
-  <footer class="container footer">© <span id="year"></span> Attendance App</footer>
+  <div id="tsparticles"></div>
+  <div class="dashboard">
+    <aside class="sidebar">
+      <div class="brand"><i class="fas fa-chart-pie"></i> Attendance</div>
+      <nav class="nav-links">
+        <a href="/"><i class="fas fa-home"></i> Dashboard</a>
+        <a href="/take"><i class="fas fa-user-check"></i> Take Attendance</a>
+        <a href="/admin" class="active"><i class="fas fa-users-cog"></i> Admin</a>
+        <a href="/reports"><i class="fas fa-chart-line"></i> Reports</a>
+      </nav>
+    </aside>
+    <div class="main-content">
+      <header class="topbar">
+        <button class="mobile-toggle" id="mobileToggle"><i class="fas fa-bars"></i></button>
+        <div class="topbar-title">Admin Management</div>
+        <div class="topbar-actions">
+          <button class="theme-toggle" id="themeToggle"><i class="fas fa-moon"></i></button>
+        </div>
+      </header>
+      <main class="content-area">
+        <div class="grid-2">
+          <section class="card">
+            <h2><i class="fas fa-user-plus text-primary"></i> Add Student</h2>
+            <form id="addForm" class="form">
+              <div>
+                <label>Name</label>
+                <input name="name" required placeholder="John Doe">
+              </div>
+              <div>
+                <label>Roll Number</label>
+                <input name="roll" required placeholder="101">
+              </div>
+              <div>
+                <label>Class/Section</label>
+                <input name="className" placeholder="e.g. 10A">
+              </div>
+              <button class="btn" type="submit" style="margin-top: 0.5rem;"><i class="fas fa-save"></i> Add Student</button>
+            </form>
+            <p id="addMsg" class="msg"></p>
+          </section>
+          <section class="card">
+            <h2><i class="fas fa-list-ul text-primary"></i> Student List</h2>
+            <div id="studentsList" style="max-height: 400px; overflow-y: auto; padding-right: 0.5rem;"></div>
+          </section>
+        </div>
+      </main>
+      <footer>© <span id="year"></span> Attendance App</footer>
+    </div>
+  </div>
   <script src="/admin.js"></script>
+  <script src="/ui.js"></script>
   <script>document.getElementById("year").textContent=new Date().getFullYear();</script>
 </body>
 </html>
